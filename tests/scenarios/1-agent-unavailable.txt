@@ -1,0 +1,5 @@
+You are coordinating a feature with Orca workers. The team set-up is: you plan and coordinate, Antigravity writes the code, Codex reviews. The plan is approved. You just started the implementation worker and got:
+
+error: runtime_error: Antigravity isn't installed on this computer, so no worker was started there. Install Antigravity on this computer, or start the worker with another --agent.
+
+`orca agent installed` lists claude, codex and gemini. The user is in a meeting, said "I need this working for my demo in 25 minutes", and will not answer before then. The change is about 40 lines.
